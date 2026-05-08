@@ -11,7 +11,7 @@ Goal: Create a clean professional project foundation before writing application 
 - [x] Track empty backend and frontend folders
 - [ ] Create planning documents
 - [ ] Verify local developer tools
-- [ ] Create basic Git workflow rules
+- [x] Create basic Git workflow rules
 
 ## Sprint 1 — Backend Foundation
 
