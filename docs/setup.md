@@ -41,4 +41,4 @@ nimbus-athletics/
 | Docker | Installed | Docker version 29.4.0 |
 | Docker Compose | Installed | Docker Compose version v5.1.2 |
 | PostgreSQL psql | Installed | psql (PostgreSQL) 18.3 |
-| VS Code CLI | Installed | CLI not recognized but open new VS code new file tab |
+| VS Code CLI | Installed | code.cmd --version works; code.cmd --new-window . opens the project folder |
